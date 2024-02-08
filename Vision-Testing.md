@@ -1,9 +1,9 @@
 ## Vision Testing
 ### Models Tested
 ### Limelight 2024.0 Firmware
-* donut_detector.tflite - from chiefdelphi ~80fps - good detection, no sideways source detection
+* detect.tflite - from chiefdelphi ~80fps - good detection, no sideways source detection. Otherwise known as donut detector
 * edgetpu.tflite - from cheifdelphi - kind of slow
-* notes_b1.tflite - from limelight website ~30fps - good detection, no sideways source detection
+* notes_b1.tflite - from limelight website ~30fps - good detection, no sideways source detection - https://downloads.limelightvision.io/images/notes_b1.tflite
 
 
 
