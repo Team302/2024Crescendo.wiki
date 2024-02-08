@@ -1,6 +1,14 @@
+## Limelight
+* Docs - https://docs.limelightvision.io/docs/docs-limelight/getting-started/summary
+* Firmware / Downloads - https://limelightvision.io/pages/downloads
+
+## Photonvision
+* Docs - https://docs.photonvision.org/en/latest/index.html
+* Firmware / Downloads - https://github.com/PhotonVision/photonvision/releases
+* Github - https://github.com/PhotonVision/photonvision/tree/master
+
 ## Vision Testing
-### Models Tested
-### Limelight 2024.0 Firmware
+**Models Tested using Limelight 2024.0 firmware**
 * detect.tflite - from chiefdelphi ~80fps - good detection, no sideways source detection. Otherwise known as donut detector
 * edgetpu.tflite - from cheifdelphi - kind of slow
 * notes_b1.tflite - from limelight website ~30fps - good detection, no sideways source detection - https://downloads.limelightvision.io/images/notes_b1.tflite
