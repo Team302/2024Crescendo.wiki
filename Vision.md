@@ -1,3 +1,15 @@
+## Practice Bot
+* Orange Pi 5
+** Camera1: Placer
+** Camera2: Launcher
+** ip: 10.99.99.11
+* Limelight 1
+** Name: PlacerIntake
+** ip: 10.99.99.12
+* Limelight 2
+** Name: LauncherIntake
+** ip: 10.99.99.13
+
 ## Limelight
 * Docs - https://docs.limelightvision.io/docs/docs-limelight/getting-started/summary
 * Firmware / Downloads - https://limelightvision.io/pages/downloads
