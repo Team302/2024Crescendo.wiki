@@ -2,13 +2,15 @@
 ### **Orange Pi 5**
 > * Camera1: Placer
 > * Camera2: Launcher
-> * ip: 10.99.99.11
+> * ip: 10.99.99.21
 ### **Limelight 1**
-> * Name: PlacerIntake
+> * name: limelightplacer
+> * CameraName: PlacerIntake
 > * ip: 10.99.99.12
 ### **Limelight 2**
-> * Name: LauncherIntake
-> * ip: 10.99.99.13
+> * Name: limelight-intake
+> * CameraName: LauncherIntake
+> * ip: 10.99.99.23
 
 ## Limelight
 * Docs - https://docs.limelightvision.io/docs/docs-limelight/getting-started/summary
