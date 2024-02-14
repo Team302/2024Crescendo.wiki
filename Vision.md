@@ -9,7 +9,8 @@
 > * yaw:
 > * pitch:
 ### **Limelight 1**
-> * name: limelight-p_intake
+> * id: LL4
+> * name: limelight-pintake
 > * ip: 10.99.99.12
 > * x:
 > * y:
@@ -17,7 +18,8 @@
 > * yaw:
 > * pitch:
 ### **Limelight 2**
-> * Name: limelight-l_intake
+> * id: LL5
+> * Name: limelight-lintake
 > * ip: 10.99.99.13
 > * x:
 > * y:
