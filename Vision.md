@@ -3,14 +3,27 @@
 > * Camera1: Placer
 > * Camera2: Launcher
 > * ip: 10.99.99.11
+> * x:
+> * y:
+> * z:
+> * yaw:
+> * pitch:
 ### **Limelight 1**
-> * name: limelight-placer
-> * CameraName: PlacerIntake
+> * name: limelight-p_intake
 > * ip: 10.99.99.12
+> * x:
+> * y:
+> * z:
+> * yaw:
+> * pitch:
 ### **Limelight 2**
-> * Name: limelight-intake
-> * CameraName: LauncherIntake
+> * Name: limelight-l_intake
 > * ip: 10.99.99.13
+> * x:
+> * y:
+> * z:
+> * yaw:
+> * pitch:
 
 ## Limelight
 * Docs - https://docs.limelightvision.io/docs/docs-limelight/getting-started/summary
