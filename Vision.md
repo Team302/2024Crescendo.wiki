@@ -1,31 +1,28 @@
-## Practice Bot
-### **Orange Pi 5**
-> * Camera1: Placer
-> * Camera2: Launcher
-> * ip: 10.99.99.11
-> * x:
-> * y:
-> * z:
-> * yaw:
-> * pitch:
-### **Limelight 1**
-> * id: LL4
+### **L23-1**
+> * name: limelight-launche
+> * ip: 10.99.99.21
+> * use: apriltag
+> * sw: 2024.4.0
+### **LL3-1**
 > * name: limelight-pintake
 > * ip: 10.99.99.12
-> * x:
-> * y:
-> * z:
-> * yaw:
-> * pitch:
-### **Limelight 2**
-> * id: LL5
-> * Name: limelight-lintake
-> * ip: 10.99.99.13
-> * x:
-> * y:
-> * z:
-> * yaw:
-> * pitch:
+> * use: notes
+> * sw: 2024.4.0
+### **LL3-2**
+> * name: limelight-pintake
+> * ip: 10.3.2.10
+> * use: notes
+> * sw: 2024.4.0
+### **LL3-3**
+> * name: limelight-lintake
+> * ip: 10.3.2.10
+> * use: notes
+> * sw: 2024.4.0
+### **LL3-4**
+> * name: limelight-launche
+> * ip: 10.3.2.11
+> * use: apriltag
+> * sw: 2024.4.0
 
 ## Limelight
 * Docs - https://docs.limelightvision.io/docs/docs-limelight/getting-started/summary
