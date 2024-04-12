@@ -1,28 +1,44 @@
 ### **LL2-1**
 > * name: limelight-launche
-> * ip: 10.99.99.21
+> * ip: 10.99.99.x (dhcp)
 > * use: apriltag
-> * sw: 2024.4.0
+> * description: badusb
+> * sw: 2024.5.0
+
 ### **LL3-1**
 > * name: limelight-pintake
-> * ip: 10.99.99.12
+> * ip: 10.99.99.x (dhcp)
 > * use: notes
-> * sw: 2024.4.0
+> * description: coral
+> * sw: 2024.5.0
+
 ### **LL3-2**
 > * name: limelight-pintake
 > * ip: 10.3.2.10
 > * use: notes
-> * sw: 2024.4.0
+> * description: coral
+> * sw: 2024.5.0
+
 ### **LL3-3**
-> * name: limelight-lintake
-> * ip: 10.3.2.10
+> * name: unused
+> * ip: unset
 > * use: notes
-> * sw: 2024.4.0
+> * description: coral attached
+> * sw: 2024.5.0
+
 ### **LL3-4**
+> * name: unused
+> * ip: unset
+> * use: apriltag
+> * description: badusb
+> * sw: 2024.5.0
+
+### **LL3G-1**
 > * name: limelight-launche
 > * ip: 10.3.2.11
 > * use: apriltag
-> * sw: 2024.4.0
+> * description: 
+> * sw: 2024.5.0
 
 ## Limelight
 * Docs - https://docs.limelightvision.io/docs/docs-limelight/getting-started/summary
