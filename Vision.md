@@ -5,6 +5,13 @@
 > * description: badusb
 > * sw: 2024.5.0
 
+### **LL2-3**
+> * name: unused
+> * ip: unused
+> * use: none
+> * description: microusb port is recessed and hidden
+> * sw: ??
+
 ### **LL3-1**
 > * name: limelight-pintake
 > * ip: 10.99.99.x (dhcp)
