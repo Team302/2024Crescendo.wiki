@@ -5,12 +5,12 @@
 > * description: badusb
 > * sw: 2024.5.0
 
-### **LL2-3**
+### **LL2-2**
 > * name: says broked boy on it
 > * ip: unused
 > * use: none
-> * description: broked?
-> * sw: ??
+> * description: broked? fan doesn't work
+> * sw: 2024.7 (6/25/2024 flashed)
 
 ### **LL2-3**
 > * name: unused
