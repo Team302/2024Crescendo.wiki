@@ -29,9 +29,9 @@
 ### **LL3-4**
 > * name: unused
 > * ip: unset
-> * use: apriltag
+> * use: apriltag only
 > * description: badusb
-> * sw: 2024.5.0
+> * sw: 2024.7.0 (flashed 6/25/2024)
 
 ### **LL3G-1**
 > * name: limelight-launche
