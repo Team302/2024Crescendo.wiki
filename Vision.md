@@ -6,6 +6,13 @@
 > * sw: 2024.5.0
 
 ### **LL2-3**
+> * name: says broked boy on it
+> * ip: unused
+> * use: none
+> * description: broked?
+> * sw: ??
+
+### **LL2-3**
 > * name: unused
 > * ip: unused
 > * use: none
