@@ -1,9 +1,9 @@
 ### **LL2-1**
-> * name: limelight-launche
-> * ip: 10.99.99.x (dhcp)
+> * name: unused
+> * ip: unused
 > * use: apriltag
 > * description: badusb
-> * sw: 2024.5.0
+> * sw: 2024.9.1 (7/10/2024)
 
 ### **LL2-2**
 > * name: says broked boy on it
