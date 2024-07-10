@@ -20,25 +20,25 @@
 > * sw: ??
 
 ### **LL3-1**
-> * name: limelight-pintake
-> * ip: 10.99.99.x (dhcp)
+> * name: unused
+> * ip: unset
 > * use: notes
 > * description: coral
-> * sw: 2024.5.0
+> * sw: 2024.9.1 (flashed 7/10/2024)
 
 ### **LL3-2**
 > * name: limelight-pintake
 > * ip: 10.3.2.10
 > * use: notes
 > * description: coral
-> * sw: 2024.5.0
+> * sw: 2024.9.1 (flashed 7/8/2024)
 
 ### **LL3-3**
 > * name: unused
 > * ip: unset
 > * use: notes
 > * description: coral attached
-> * sw: 2024.5.0
+> * sw: 2024.9.1 (flashed 7/10/2024)
 
 ### **LL3-4**
 > * name: unused
@@ -52,7 +52,7 @@
 > * ip: 10.3.2.11
 > * use: apriltag
 > * description: 
-> * sw: 2024.5.0
+> * sw: 2024.9.1 (flashed 7/8/2024)
 
 ## Limelight
 * Docs - https://docs.limelightvision.io/docs/docs-limelight/getting-started/summary
